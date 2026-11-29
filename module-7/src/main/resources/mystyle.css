@@ -1,0 +1,33 @@
+/*
+    Eric Sengvanhpheng
+    CSD 420 - Advanced Java
+    Module 7 - JavaFX CSS Styling
+    November 2026
+
+    Defines the style classes and IDs for styling panes and circles
+    in StyleSheetDemo.
+*/
+
+/* Default white fill and black outline for plain circles */
+.plaincircle{
+    -fx-fill:white;
+    -fx-stroke:black;
+}
+  
+/* Black border and width styling for container panes */
+.border{
+    -fx-border-color: black;
+    -fx-border-width: 5;
+}
+
+/* Unique red fill override for circle 3 */
+#redcircle{
+    -fx-fill: red;
+    -fx-stroke: red;
+}
+
+/* Unique green fill override for circle 4 */
+#greencircle{
+    -fx-fill: green;
+    -fx-stroke: green;
+}
